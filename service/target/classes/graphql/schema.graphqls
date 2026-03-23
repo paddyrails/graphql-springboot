@@ -1,0 +1,10 @@
+
+type User {
+    name: String
+    address: String
+    salary: Float
+}
+
+type Query {
+    users: [User!]!
+}
